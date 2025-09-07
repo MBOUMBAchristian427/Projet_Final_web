@@ -1,0 +1,319 @@
+*{
+    font-family: poppins;
+    margin: 0;
+    padding: 0;
+}
+/*propriete au niveau du header*/
+header{
+    background-color: rgb(50, 194, 199);
+    width: 100%;
+    height: 110px;
+}
+.navbar{
+    display: flex;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 3%;
+    gap: 35%;
+}
+.navigation ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 40px;
+    
+
+}
+ul li a{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 21px;
+    color: white;
+
+}
+ul li a:hover{
+    color: black;
+}
+.navbar h2{
+    color: black ;
+    font-weight: bold;
+     transition: color 0.5s ease, transform 0.5s ease;
+     cursor: pointer;
+
+}
+.navbar h2:hover{
+    color: white;
+    transform: translateX(20px);
+}
+/*propriete au niveau de la page accueil*/
+.section-accueil-plus{
+    display: flex;
+    justify-content: center;
+    
+    
+}
+.section-accueil{
+  background-image: url("Back.webp"); 
+  background-size: cover;                   
+  background-position: center;              
+  background-repeat: no-repeat;             
+  height: 84vh;                            
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center
+}
+.corps-accueil{
+    padding-top: 14%;
+    margin-left: -15%;
+    
+}
+span{
+    color: rgba(34, 236, 243, 0.932);
+}
+.corps-accueil h1{
+    font-size: 33px;
+    font-weight: bold;
+}
+.Button-realise{
+    
+    background-color: rgb(50, 194, 199);
+    width: 50%;
+    height: 12%;
+    font-weight: bold;
+    font-size: 28px;
+    border: 7px solid rgb(50, 194, 199) ;
+    border-radius: 45px; /* coins arrondis */
+   
+    box-shadow: 7px 8px 12px rgba(50, 194, 199, 0.4);
+}
+.Button-realise a{
+    text-decoration: none;
+    color: white;
+}
+.banniere-image{
+    width: 20%;
+    height: 10%;
+    margin-left: 100px;
+}
+/*Pied de page*/
+footer{
+   background-color: rgb(50, 194, 199);
+    width: 100%;
+    height: 70px;
+}
+
+.copyright{
+    display: flex;
+    justify-content: center;
+    gap: 25%;
+    padding-top: 25px;
+}
+.copy p{
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: black;
+}
+
+.reseaux-footer {
+    
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.reseaux-footer a {
+    color:white;
+    font-size: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.reseaux-footer a:hover {
+    color: rgb(2, 2, 92);
+    transform: translateY(-3px);
+}
+.copy span{
+    color: white;
+}
+/*Propriete de la page a propos*/
+.section-propos{
+  background-image: url("Back.webp"); 
+  background-size: cover;                   
+  background-position: center;              
+  background-repeat: no-repeat;             
+  height: 84vh;                            
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 7%; 
+}
+.texte-propos{
+    padding-top: 3%;
+    font-size: 30px;
+
+}
+.boutton-propos{
+     background-color: rgb(50, 194, 199);
+    width: 28%;
+    height: 7%;
+    font-weight: bold;
+    font-size: 24px;
+    border: 7px solid rgb(50, 194, 199) ;
+    border-radius: 45px; /* coins arrondis */
+    box-shadow: 7px 8px 12px rgba(50, 194, 199, 0.4);
+}
+.boutton-propos1{
+    margin-left: 3%;
+}
+.boutton-propos a{
+     text-decoration: none;
+    color: white;
+    text-align: center;
+}
+
+/*Propriete de la page realisations*/
+.realisation{
+  background-image: url("Back.webp"); 
+  background-size: cover;                   
+  background-position: center;              
+  background-repeat: no-repeat;             
+  height: 84vh;                            
+  align-items: center;
+  justify-content: center;
+  text-align: center
+}
+/*Propriete de la page competences*/
+.competences{
+  background-image: url("Back.webp"); 
+  background-size: cover;                   
+  background-position: center;              
+  background-repeat: no-repeat;             
+  height: 84vh;                            
+  align-items: center;
+  justify-content: center;
+  text-align: center
+}
+/*Propriete de la page contact*/
+.section-contact{
+  background-size: cover;                   
+  background-position: center;              
+  background-repeat: no-repeat;
+  width: 100%;             
+  height: 84vh;                            
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.section-contact h2 {
+    color: var(--couleur-principale);
+    margin-bottom: 1rem;
+}
+.coordonnees-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.carte-contact {
+    background: var(--couleur-claire);
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.carte-contact:hover {
+    transform: translateY(-10px);
+}
+
+.carte-contact i {
+    font-size: 2.5rem;
+    color: var(--couleur-principale);
+    margin-bottom: 20px;
+}
+
+.carte-contact h3 {
+    color: var(--couleur-principale);
+    margin-bottom: 10px;
+}
+
+.formulaire-contact {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--couleur-claire);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.formulaire-contact h2 {
+    text-align: center;
+    color: var(--couleur-principale);
+    margin-bottom: 30px;
+}
+
+.groupe-form {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.groupe-form input,
+.groupe-form textarea {
+    width: 100%;
+    padding: 10px 0;
+    font-size: 16px;
+    border: none;
+    border-bottom: 2px solid #ddd;
+    outline: none;
+    background: transparent;
+    transition: border-color 0.3s ease;
+}
+
+.groupe-form label {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    font-size: 16px;
+    color: #666;
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+.groupe-form input:focus ~ label,
+.groupe-form textarea:focus ~ label,
+.groupe-form input:valid ~ label,
+.groupe-form textarea:valid ~ label {
+    top: -20px;
+    font-size: 12px;
+    color: var(--couleur-principale);
+}
+
+.groupe-form input:focus,
+.groupe-form textarea:focus {
+    border-bottom-color: var(--couleur-principale);
+}
+
+.bouton-envoi {
+    background-color: var(--couleur-principale);
+    color: var(--couleur-claire);
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    font-weight: bold;
+}
+
+.bouton-envoi:hover {
+    background-color: var(--couleur-secondaire);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
